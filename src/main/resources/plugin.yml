@@ -1,0 +1,13 @@
+name: PriceLore
+version: 1.0.0
+main: me.bddumb.pricelore.PriceLorePlugin
+api-version: '1.21'
+depend: [Essentials, packetevents]
+commands:
+  pricelore:
+    description: Reload PriceLore prices
+    usage: /pricelore reload
+    permission: pricelore.reload
+permissions:
+  pricelore.reload:
+    default: op
